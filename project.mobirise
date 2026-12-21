@@ -1,7 +1,7 @@
 {
   "settings": {
     "name": "Raddecom Solutions 2027 2",
-    "currentPage": "contact.html",
+    "currentPage": "concrete.html",
     "theme": {
       "name": "mobirise4",
       "title": "Mobirise 4",
@@ -54,15 +54,15 @@
     "robotsSwitcher": true,
     "sitemapSwitcher": true,
     "sitemapSwitcherAuto": "on",
-    "siteUrl": "https://raddecom.co.uk",
+    "siteUrl": "https://raddecom.com",
     "cookiesAlert": false,
     "imageResize": true,
     "publishChangesOnly": false,
     "modified": "2021-10-04T00:03:32.757Z",
     "google-analytics": "<meta name=\"keywords\" content=\"concrete waste container, Nuclear waste packaging solutions, shielding blocks, shielding bricks, fast deployment interim storage facility, Con-tain, nuclear, concrete, container, box, shielded, shielding, self shielded, radioactive, precast, waste, IP2, decommissioning, storage, solutions, material, nuclear material, decommissioning waste, shielded waste container, waste container, decommissioning waste container, decommissioning container, nuclear waste container, interim storage, final disposal, nuclear transport container, transport, transport container, nuclear concrete container, concrete container, precast concrete, radioactive waste container, nuclear storage container, decommissioning waste container, self shielded waste container\">",
-    "mbrsiteDomain": "ub1ulb3qog",
+    "mbrsiteDomain": "oorpthdwd9",
     "usedWebp": false,
-    "robotsText": "User-agent: *\nDisallow: /cgi-bin\nSitemap: https://raddecom.co.uk/sitemap.xml\n\n",
+    "robotsText": "User-agent: *\nDisallow: /cgi-bin\nSitemap: https://raddecom.com/sitemap.xml\n\n\n",
     "gdpr": false,
     "multilingual": false
   },
